@@ -1,1 +1,1 @@
-# hap_paper
+# Code for the analyses in the HAP paper
